@@ -1,0 +1,1 @@
+{"mappings":"AAAA;;;;AAIA","sources":["src/index.css"],"sourcesContent":["#taskThreeContainer div {\n    margin-top: 20px;\n}\n\n#el1, #el2, #el3 {\n    background-color: black;\n    width: 200px;\n    height: 200px;\n}"],"names":[],"version":3,"file":"asyncDz10.61d3354a.css.map","sourceRoot":"/__parcel_source_root/"}
